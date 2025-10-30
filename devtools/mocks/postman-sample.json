@@ -1,0 +1,23 @@
+{
+  "info": { "name": "Genesys Automation Sample" },
+  "item": [
+    {
+      "name": "List Users",
+      "request": {
+        "method": "GET",
+        "url": "https://api.mypurecloud.com/api/v2/users"
+      }
+    },
+    {
+      "name": "Update Site",
+      "request": {
+        "method": "PATCH",
+        "url": "https://api.mypurecloud.com/api/v2/telephony/config/sites/12345",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "body": { "raw": "{\"name\":\"HQ\"}" }
+      }
+    }
+  ]
+}
